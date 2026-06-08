@@ -1,0 +1,118 @@
+.url-shortener {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.url-shortener__title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+}
+
+.url-shortener__form {
+  display: flex;
+  gap: 8px;
+}
+
+.url-shortener__input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.url-shortener__input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.url-shortener__input:disabled {
+  background: #f9fafb;
+  color: #9ca3af;
+}
+
+.url-shortener__submit {
+  padding: 10px 20px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.url-shortener__submit:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.url-shortener__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.url-shortener__error {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.url-shortener__result {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.url-shortener__link {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 500;
+  word-break: break-all;
+  text-decoration: none;
+}
+
+.url-shortener__link:hover {
+  text-decoration: underline;
+}
+
+.url-shortener__copy {
+  padding: 6px 16px;
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.url-shortener__copy:hover {
+  background: #059669;
+}
+
+.url-shortener__copy--success {
+  background: #065f46;
+}
